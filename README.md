@@ -1,410 +1,224 @@
-\# Customer Analytics and RFM Segmentation
+# 🛒 Customer Analytics & RFM Segmentation
 
+### An End-to-End Retail Customer Analytics Project Using SQL Server & Power BI
 
+![Project](https://img.shields.io/badge/Project-Customer%20Analytics-blue)
+![SQL](https://img.shields.io/badge/SQL-SQL%20Server-red)
+![Power BI](https://img.shields.io/badge/Visualization-Power%20BI-yellow)
+![Analysis](https://img.shields.io/badge/Analysis-RFM%20Segmentation-green)
 
-\*\*An End-to-End Customer Analytics Project Using SQL, Excel and Power BI\*\*
+---
 
+## 📌 Project Overview
 
+This project focuses on analyzing retail transaction data to understand customer purchasing behavior, evaluate business performance, identify valuable customer segments, and analyze customer churn.
 
-\## Project Overview
+Using SQL Server and Power BI, the project transforms raw retail transaction data into meaningful business insights through data cleaning, data validation, customer segmentation, and interactive dashboard development.
 
+The project applies **RFM Analysis (Recency, Frequency, Monetary)** to segment customers based on their purchasing behavior and identify opportunities for customer retention and business growth.
 
+## 🎯 Business Objectives
 
-This project focuses on analyzing online retail transaction data to understand customer purchasing behavior, identify valuable customer segments, and generate actionable business insights.
+- Analyze overall customer and revenue performance.
+- Understand customer purchasing behavior.
+- Identify high-value and low-engagement customers.
+- Segment customers using RFM methodology.
+- Analyze customer churn patterns.
+- Evaluate customer performance across countries.
+- Support data-driven customer retention strategies.
 
+## 📂 Dataset Description
 
+**Dataset:** Online Retail II
 
-The project uses SQL Server for data preparation and cleaning, Excel for data handling, and Power BI for interactive data visualization and customer segmentation.
+The project uses retail transaction data containing customer purchases across different invoices, products, dates, and countries.
 
+The dataset contains more than **1 million transaction records**.
 
+Key data fields include:
 
-RFM (Recency, Frequency, Monetary) analysis is used to evaluate customer purchasing patterns and classify customers into meaningful segments.
+- Invoice Number
+- Stock Code
+- Description
+- Quantity
+- Invoice Date
+- Unit Price
+- Customer ID
+- Country
 
+**Note:** Raw and cleaned datasets are excluded from this repository because of their large file sizes.
 
-
-\## Business Problem
-
-
-
-Online retailers generate large volumes of transactional data, but understanding customer purchasing behavior is essential for making effective business decisions.
-
-
-
-Businesses need to identify:
-
-
-
-\- Who are their most valuable customers?
-
-\- Which customers purchase frequently?
-
-\- Which customers have not purchased recently?
-
-\- Which customers are at risk of becoming inactive?
-
-\- How can customer retention and engagement be improved?
-
-
-
-This project addresses these questions through data analytics and RFM-based customer segmentation.
-
-
-
-\## Project Objectives
-
-
-
-\- Combine and prepare transactional data from multiple datasets.
-
-\- Perform data cleaning and data quality validation using SQL.
-
-\- Identify and handle missing values and duplicate records.
-
-\- Analyze customer purchasing behavior.
-
-\- Calculate Recency, Frequency and Monetary metrics.
-
-\- Segment customers based on RFM scores.
-
-\- Develop an interactive Power BI dashboard.
-
-\- Generate business insights and recommendations.
-
-
-
-\## Dataset Description
-
-
-
-\*\*Dataset:\*\* Online Retail II
-
-
-
-The dataset contains historical online retail transactions covering two periods:
-
-
-
-\- 2009–2010
-
-\- 2010–2011
-
-
-
-The transactional data includes fields such as:
-
-
-
-\- Invoice
-
-\- StockCode
-
-\- Description
-
-\- Quantity
-
-\- InvoiceDate
-
-\- Price
-
-\- Customer\_ID
-
-\- Country
-
-
-
-The original datasets are included in compressed GZIP format inside the `Dataset` folder.
-
-
-
-\## Tools \& Technologies
-
-
+## 🛠️ Tools & Technologies
 
 | Tool | Purpose |
-
 |---|---|
+| SQL Server | Data extraction, cleaning, transformation and validation |
+| Microsoft Excel | Initial data inspection and data handling |
+| Power BI | Interactive dashboard development |
+| DAX | Business metrics and analytical calculations |
+| Git & GitHub | Version control and project documentation |
 
-| SQL Server | Data cleaning, transformation and validation |
+## ⚙️ Project Workflow
 
-| Microsoft Excel | Dataset handling |
+### 1. Data Import & Combination
 
-| Power BI | Dashboard development and visualization |
+- Imported the retail transaction datasets.
+- Combined the available dataset files.
+- Prepared the data for further analysis.
 
-| DAX | Analytical calculations and RFM metrics |
+### 2. Data Quality Checks
 
-| Git \& GitHub | Version control and project documentation |
+- Identified duplicate records.
+- Checked missing and invalid values.
+- Examined data consistency.
+- Validated important transaction fields.
 
+### 3. Data Cleaning & Deduplication
 
+- Standardized data formats.
+- Handled missing and inconsistent records.
+- Removed duplicate transactions.
+- Prepared the cleaned dataset for analysis.
 
-\## Data Cleaning and Preparation
+### 4. Final Data Validation
 
+- Validated the cleaned dataset.
+- Checked data consistency.
+- Verified the final output before dashboard development.
 
+## 📊 RFM Analysis Methodology
 
-SQL Server was used to prepare the transactional data.
+RFM Analysis is used to understand customer purchasing behavior through three dimensions.
 
+| Metric | Meaning | Business Interpretation |
+|---|---|---|
+| Recency (R) | How recently a customer purchased | Recent customer activity |
+| Frequency (F) | How frequently a customer purchased | Customer purchase engagement |
+| Monetary (M) | How much a customer spent | Customer revenue contribution |
 
+Each customer receives RFM scores based on these three metrics.
 
-The workflow included:
+The combined RFM scores are used to classify customers into six segments.
 
+### 👥 Customer Segmentation
 
+The project identifies six customer segments:
 
-1\. Creating the analytical database.
+1. **Champions** – Highest-value and highly engaged customers.
+2. **Loyal** – Customers with consistent purchasing behavior.
+3. **At Risk** – Customers showing signs of reduced engagement.
+4. **Needs Attention** – Customers requiring targeted engagement.
+5. **New** – Recently acquired customers.
+6. **Lost** – Customers who have stopped purchasing.
 
-2\. Combining both yearly datasets using UNION ALL.
+## 📈 Power BI Dashboard
 
-3\. Converting invoice dates and prices into appropriate data types.
+The project includes two interactive Power BI dashboard pages.
 
-4\. Identifying missing customer IDs.
+### 1. Business Overview Dashboard
 
-5\. Checking negative and zero quantities.
+Provides an overview of business performance through:
 
-6\. Identifying missing product descriptions.
+- Total Customers
+- Total Revenue
+- Customer Churn Percentage
+- Average Customer Value
+- Customer Distribution by Segment
+- Customer Retention by Segment
+- Monthly, Quarterly and Yearly Customer Trends
 
-7\. Detecting exact duplicate records.
+![Business Overview Dashboard](Images/IKEA%20Overview%20Page.png)
 
-8\. Removing duplicate records.
+### 2. RFM Analysis Dashboard
 
-9\. Creating the final cleaned transaction table.
+Provides detailed customer segmentation and purchasing behavior analysis through:
 
-10\. Validating the final dataset.
+- Country Performance Summary
+- Total Customers and Revenue by Country
+- Average Recency Score
+- Average Frequency Score
+- Average Monetary Score
+- Customer Segment Analysis
+- Customer Churn Trends
 
+![RFM Analysis Dashboard](Images/IKEA%20RFM.png)
 
+## 💡 Key Business Insights
 
-\## RFM Analysis Methodology
+Based on the completed analysis:
 
+- Analyzed **5,881 customers** across six customer segments.
+- Identified Champions as approximately **22% of customers**.
+- Champions contributed approximately **68% of total revenue**.
+- Observed an overall customer churn percentage of approximately **50.9%**.
+- Identified customer purchasing and churn patterns across different time periods.
+- Analyzed country-level customer performance and customer value.
 
+## 🚀 Business Recommendations
 
-RFM analysis evaluates customer behavior using three dimensions.
+Based on the analytical findings:
 
+- **Retain Champions:** Introduce loyalty programs and exclusive benefits to retain high-value customers.
+- **Engage Loyal Customers:** Encourage repeat purchases through personalized offers.
+- **Reactivate At-Risk Customers:** Develop targeted campaigns to bring inactive customers back.
+- **Improve New Customer Retention:** Encourage second purchases through onboarding offers.
+- **Investigate Customer Churn:** Identify factors contributing to customer inactivity and improve retention strategies.
+- **Optimize Customer Engagement:** Use RFM segments to create targeted marketing strategies.
 
-
-\### Recency (R)
-
-Measures how recently a customer made a purchase.
-
-
-
-\### Frequency (F)
-
-Measures how frequently a customer purchases.
-
-
-
-\### Monetary (M)
-
-Measures the total monetary value of customer purchases.
-
-
-
-These metrics are used to calculate RFM scores and understand customer purchasing behavior.
-
-
-
-\## Customer Segmentation
-
-
-
-RFM analysis is used to classify customers into meaningful groups, such as:
-
-
-
-\- Champions
-
-\- Loyal Customers
-
-\- Potential Loyalists
-
-\- New Customers
-
-\- At Risk Customers
-
-\- Customers Needing Attention
-
-\- Hibernating Customers
-
-
-
-The segmentation helps businesses understand customer value and prioritize retention strategies.
-
-
-
-\## Power BI Dashboard
-
-
-
-An interactive dashboard was developed to visualize customer analytics and RFM segmentation.
-
-
-
-\### Dashboard Screenshots
-
-
-
-\*\*Dashboard Overview\*\*
-
-
-
-!\[Dashboard Overview](Images/IKEA%20Overview%20Page.png)
-
-
-
-\*\*RFM Segmentation\*\*
-
-
-
-!\[RFM Analysis](Images/IKEA%20RFM.png)
-
-
-
-\*\*Dashboard Home Page\*\*
-
-
-
-!\[Dashboard Home](Images/IKEA%20Home%20Page.png)
-
-
-
-\## Key Business Insights
-
-
-
-The dashboard supports analysis of:
-
-
-
-\- Customer purchasing behavior.
-
-\- Customer value distribution.
-
-\- Recency, Frequency and Monetary patterns.
-
-\- Customer segment distribution.
-
-\- High-value and potentially inactive customers.
-
-
-
-\*Specific numerical findings and business insights will be documented after validating the dashboard results.\*
-
-
-
-\## Business Recommendations
-
-
-
-Based on the RFM segmentation framework:
-
-
-
-\- Reward Champions with loyalty benefits and exclusive offers.
-
-\- Encourage Loyal Customers through personalized engagement.
-
-\- Convert Potential Loyalists into repeat customers.
-
-\- Re-engage At Risk Customers through targeted campaigns.
-
-\- Use win-back campaigns for Hibernating Customers.
-
-\- Monitor customer retention and purchasing trends regularly.
-
-
-
-\## Project Folder Structure
-
-
+## 📁 Project Structure
 
 ```text
-
 Customer-Analytics-and-RFM-Segmentation/
-
 │
-
 ├── Dataset/
-
-│   ├── RetailCleaned.csv.gz
-
-│   ├── online\_retail\_II page 1.csv.gz
-
-│   └── online\_retail\_II page 2.csv.gz
-
+│   └── (Raw and cleaned datasets - excluded from GitHub)
 │
-
-├── SQL/
-
-│   ├── 01\_Data\_Import\_and\_Combination.sql
-
-│   ├── 02\_Data\_Quality\_Checks.sql
-
-│   ├── 03\_Data\_Cleaning\_and\_Deduplication.sql
-
-│   └── 04\_Final\_Data\_Validation.sql
-
-│
-
-├── PowerBI/
-
-│   ├── Customer-Analytics-Dashboard.pbix
-
-│   └── Customer-Analytics-Theme.json
-
-│
-
 ├── Images/
-
 │   ├── IKEA Home Page.png
-
 │   ├── IKEA Logo.png
-
 │   ├── IKEA Overview Page.png
-
 │   └── IKEA RFM.png
-
 │
-
+├── PowerBI/
+│   ├── Customer-Analytics-Dashboard.pbix
+│   └── Customer-Analytics-Theme.json
+│
+├── SQL/
+│   ├── 01_Data_Import_and_Combination.sql
+│   ├── 02_Data_Quality_Checks.sql
+│   ├── 03_Data_Cleaning_and_Deduplication.sql
+│   └── 04_Final_Data_Validation.sql
+│
 ├── Business-Requirements.docx
-
-├── .gitignore
-
-└── README.md
-
+├── README.md
+└── .gitignore
 ```
 
+## ▶️ How to Use This Project
 
+1. Clone or download this GitHub repository.
+2. Obtain the Online Retail II dataset and place the required source files in the `Dataset` folder.
+3. Open SQL Server Management Studio (SSMS).
+4. Execute the SQL scripts in the numbered order.
+5. Review the data quality and validation results.
+6. Open the Power BI dashboard file from the `PowerBI` folder.
+7. Refresh the data source connections according to your local dataset location.
+8. Explore the Business Overview and RFM Analysis dashboard pages.
 
-\## How to Use This Project
+**Note:** Update the dataset paths and SQL Server connections according to your local environment before executing the project.
 
+## 👨‍💻 Author
 
+**Brahmendra Sai Rishi Kale**
 
-1\. Clone or download this repository.
+Aspiring Data Analyst | SQL | Power BI | Excel | Python
 
-2\. Extract the compressed datasets using 7-Zip or another GZIP-compatible utility.
+📍 Hyderabad, India
 
-3\. Import the original transaction data into SQL Server.
+🔗 GitHub: [SaiRishikale](https://github.com/SaiRishikale)
 
-4\. Execute the SQL scripts in the documented order.
+---
 
-5\. Open the Power BI dashboard using Microsoft Power BI Desktop.
+⭐ If you find this project useful, feel free to explore the repository and its SQL scripts and Power BI dashboards.
 
-6\. Explore customer analytics and RFM segmentation.
-
-
-
-\## Author
-
-
-
-\*\*Sai Rishikale\*\*
-
-
-
-GitHub: \[SaiRishikale](https://github.com/SaiRishikale)
-
-
-
-\---
-
-
-
-\*This project was developed as an end-to-end Data Analytics portfolio project to demonstrate SQL-based data preparation, customer analytics, RFM segmentation and Power BI dashboard development.\*
-
+**Thank you for visiting!**
