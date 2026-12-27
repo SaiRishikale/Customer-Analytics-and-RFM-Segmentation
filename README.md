@@ -111,48 +111,15 @@ The project identifies six customer segments:
 5. **New** – Recently acquired customers.
 6. **Lost** – Customers who have stopped purchasing.
 
-## 📈 Power BI Dashboard
-
-The project includes two interactive Power BI dashboard pages.
+## 📊 Power BI Dashboard
 
 ### 1. Business Overview Dashboard
 
-Provides an overview of business performance through:
-
-- Total Customers
-- Total Revenue
-- Customer Churn Percentage
-- Average Customer Value
-- Customer Distribution by Segment
-- Customer Retention by Segment
-- Monthly, Quarterly and Yearly Customer Trends
-
-![Business Overview Dashboard](Images/IKEA%20Overview%20Page.png)
+![Business Overview](Images/Business%20Overview.png)
 
 ### 2. RFM Analysis Dashboard
 
-Provides detailed customer segmentation and purchasing behavior analysis through:
-
-- Country Performance Summary
-- Total Customers and Revenue by Country
-- Average Recency Score
-- Average Frequency Score
-- Average Monetary Score
-- Customer Segment Analysis
-- Customer Churn Trends
-
-![RFM Analysis Dashboard](Images/IKEA%20RFM.png)
-
-## 💡 Key Business Insights
-
-Based on the completed analysis:
-
-- Analyzed **5,881 customers** across six customer segments.
-- Identified Champions as approximately **22% of customers**.
-- Champions contributed approximately **68% of total revenue**.
-- Observed an overall customer churn percentage of approximately **50.9%**.
-- Identified customer purchasing and churn patterns across different time periods.
-- Analyzed country-level customer performance and customer value.
+![RFM Analysis](Images/RFM%20Analysis.png)
 
 ## 🚀 Business Recommendations
 
