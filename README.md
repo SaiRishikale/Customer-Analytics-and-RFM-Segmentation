@@ -141,10 +141,9 @@ Customer-Analytics-and-RFM-Segmentation/
 │   └── (Raw and cleaned datasets - excluded from GitHub)
 │
 ├── Images/
-│   ├── IKEA Home Page.png
+│   ├── Business Overview.png
 │   ├── IKEA Logo.png
-│   ├── IKEA Overview Page.png
-│   └── IKEA RFM.png
+│   ├── RFM Analysis.png
 │
 ├── PowerBI/
 │   ├── Customer-Analytics-Dashboard.pbix
